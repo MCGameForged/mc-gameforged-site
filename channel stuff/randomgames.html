@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Hub – M.C. Gameforged</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="cursor"></div>
+
+    <nav>
+        <h2 class="logo">M.C. Gameforged</h2>
+        <ul>
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#videos">Videos</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="randomgame.html">Game Hub</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero small-hero">
+        <h1 class="glow-title">Game Hub</h1>
+        <p>Mini games, chaos, and random stuff 😝</p>
+    </header>
+
+    <main class="gamehub">
+
+        <!-- LEFT: CATEGORIES -->
+        <aside class="gamehub-sidebar">
+            <h3>Categories</h3>
+            <ul>
+                <li class="active" data-category="clicker">Clickers</li>
+                <li data-category="tycoon">Tycoons</li>
+                <li data-category="rng">RNG / Luck</li>
+                <li data-category="reaction">Reaction</li>
+                <li data-category="memory">Memory</li>
+                <li data-category="chaos">Chaos</li>
+            </ul>
+        </aside>
+
+        <!-- RIGHT: GAME LIST -->
+        <section class="gamehub-list">
+            <h2 id="categoryTitle">Clickers</h2>
+            <div id="gameList" class="gamehub-grid">
+                <!-- Filled by JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FULLSCREEN GAME PANEL -->
+    <div id="gameOverlay" class="game-overlay hidden">
+        <div class="game-overlay-inner">
+            <button id="closeGame" class="close-btn">✖</button>
+            <h2 id="gameTitle"></h2>
+            <p id="gameDesc"></p>
+            <div id="gameArea"></div>
+        </div>
+    </div>
+
+    <script src="randomgames.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

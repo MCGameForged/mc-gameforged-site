@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.C. Gameforged VR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- VR POINTER -->
+    <div id="cursor"></div>
+
+    <!-- LOADING SCREEN -->
+    <div id="loader">
+        <h1 class="loading-title">M.C. GAMEFORGED VR</h1>
+        <div class="spinner"></div>
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <h2 class="logo">M.C. Gameforged</h2>
+   <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#videos">Videos</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="randomgames.html">Random Games</a></li>
+</ul>
+
+    </nav>
+
+    <header class="hero" id="hero">
+        <canvas id="particles"></canvas>
+
+        <img src="assets/slime.png" class="mascot" alt="Mascot">
+
+        <h1 class="glow-title">M.C. Gameforged VR</h1>
+        <p>Immersive VR Chaos • Meta Quest Adventures • Pure Energy</p>
+    </header>
+
+<section id="about">
+    <h2>About the Channel</h2>
+    <p>
+        Hey! I’m M.C. Gameforged  just someone who loves VR chaos and having a laugh 😝  
+        I make funny moment and random VR adventures on vr.  
+        If you like energy, stupidity, and pure VR madness, you’re in the right place.
+    </p>
+</section>
+
+
+    <section id="videos">
+        <h2>Latest Videos</h2>
+        <div class="video-grid">
+
+            <!-- VIDEO 1 -->
+            <div class="video-card" onclick="window.open('https://www.youtube.com/watch?v=C4j2A1Z9JGM&t=94s', '_blank')">
+                <img src="assets/thumbnails/video1.jpg" alt="Video Thumbnail">
+                <h3>My Latest VR Adventure</h3>
+            </div>
+
+            <!-- VIDEO 2 -->
+            <div class="video-card" onclick="window.open('https://www.youtube.com/watch?v=FqmrrnmWMww&t=96s', '_blank')">
+                <img src="assets/thumbnails/video2.jpg" alt="Video Thumbnail">
+                <h3>My (Bad) Introduction Video</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Connect With Me</h2>
+
+        <div class="socials">
+            <div class="social-card" onclick="window.open('https://www.youtube.com/@M.C.Gameforged', '_blank')">
+                <h3>YouTube</h3>
+                <p>@M.C.Gameforged</p>
+            </div>
+
+            <div class="social-card" onclick="window.open('https://www.instagram.com/M.C.GAMEFORGED', '_blank')">
+                <h3>Instagram</h3>
+                <p>M.C. GAMEFORGED</p>
+            </div>
+
+            <div class="social-card" onclick="window.open('https://www.tiktok.com/@cool_vr_stuff', '_blank')">
+                <h3>TikTok</h3>
+                <p>@M.C.Vr</p>
+            </div>
+        </div>
+
+        <button id="ytButton">Visit My YouTube</button>
+    </section>
+
+    <footer>
+        <p>© 2026 M.C. Gameforged VR — All Chaos Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
